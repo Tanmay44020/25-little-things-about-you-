@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>25 little things about you, Arya</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background: #f6f3f0;
+      color: #3b3b3b;
+      text-align: center;
+      padding: 30px;
+    }
+    h1 {
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+    p.note {
+      font-size: 16px;
+      margin-bottom: 30px;
+      color: #555;
+    }
+    button {
+      background: #d9b8a0;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+    .chit {
+      margin-top: 25px;
+      font-size: 18px;
+      line-height: 1.5;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>25 little things about you, Arya..</h1>
+  <p class="note">Hey aaru, I made something for you.. take your time</p>
+
+  <button onclick="openChit()">Open a chit 🌷</button>
+
+  <div class="chit" id="chitText"></div>
+
+  <script>
+    const chits = [
+`Things that make you "you"
+What makes you, you is the quiet comfort you bring. The way you make people feel seen, safe, and understood without even trying. That warmth is rare and it’s completely yours`,
+
+`Admiring you and things I'm proud of you
+The way you care for everyone, the way you handle everything even if it's not you job to do always proud of you`,
+
+`How you made me feel loved, how you shows up for everyone you loves
+You make everyone feels seen even tiny moments, I feel the way you listen actually cared and it makes me feel soo lucky`,
+
+`How much you stood for me
+You have always been my moon even in ways you probably don't know always there, always believing in me even when things got difficult`,
+
+`Our memories together
+There are thousands of them those late night calls texts just talking about nothing for hours`,
+
+`Any tiny thing about you
+How you always put your hand on your cheeks while taking photos those thumbs ups, I can't get over how cute you look while sticking out your tongue in photos soo mischievous and adorable`,
+
+`You're kindness
+Even tho you deal with your own problems you are always making someone's day better`,
+
+`You're Supportiveness
+No matter what situation is always by my side and making me feel like I can do everything`,
+
+`You're loyalty
+You are someone who'll never switch sides once you are in that's all in and that's just wowwww`,
+
+`You're caring nature
+You care soo much ik you won't agree but we weren't talking much but I had a surgery and you were checking on me every single day`,
+
+`You're Uniqueness
+No one I have never met someone as unique as you are warmth, caring, honesty just one of it's kind`,
+
+`Songs that remind's me of you
+Lavender by Azooz
+Kashish by Ashish Bhatia
+Pal Pal Dil Ke pas. by Kishore Kumar
+Ek ajnabee haseena Se. By Kishore Kumar
+Riptide by Vance Joy
+Sailor Song by Gigi Perez
+Dandelions by Ruth B`,
+
+`You're smile
+Your smile uff!!! It's the kind that can turn my whole day around even if I'm feeling down`,
+
+`You're voice
+Your voice uff soft soothing comforting no matter what you are saying yk just a vn makes my whole day`,
+
+`My most favourite memory with you
+There are soo many but some of them has to be those endless nights we used to talk laughed at dumb things I realised I can be myself with you, and when your mood was of and I said something and then suddenly your mood lighted up`,
+
+`Things I would love to experience with you someday
+Silly adventures watching sunsets traveling together Seeing you laugh in real life`,
+
+`The way you listens
+Just listening but making feel like understanding in a way no one else does`,
+
+`Why does you feel like home even tho being online
+Because your presence even though screen warm safe completly yours like I belong there`,
+
+`What things I would thank you for
+For never giving up on me
+For having patience
+For believing in me
+For just being as amazing as youself`,
+
+`How you changed me
+To be more responsible more understanding to be someone better and good`,
+
+`Things you do without realising how much sweet they are
+Little texts checking in small things sending your vid what you're doing maybe you don't know but they mean world to me`,
+
+`A wish for your future
+I pray you find eternal happiness, happiness soo bigger than anything you every imagined love as genuine as you are and endless laughter`,
+
+`The first time I felt real connection with you
+The moment you scolded me not to do dumb stuff when you never gave up on me always forgave me and when you started coming in my dreams`,
+
+`What I hope you never change about yourself
+Your kindness your laughter your everything you are perfect`
+    ];
+
+    const finalChit = 
+`aaru yk you have mattered to me a lot and still matter to me
+I have made soo many mistakes soo many dumb stuff that has resulted in this distance
+yk I may barely know your world but something in me always tells me to know every corner of it to be with you
+I love you a lot Arya
+I miss you a lot
+but once if you have me another chance I'll tell you I have changed
+I have known my every mistake I did
+I'm sorry
+I miss youu soo much`;
+
+    let remaining = [...chits];
+
+    function openChit() {
+      const display = document.getElementById("chitText");
+
+      if (remaining.length > 0) {
+        const index = Math.floor(Math.random() * remaining.length);
+        display.textContent = remaining[index];
+        remaining.splice(index, 1);
+      } else {
+        display.textContent = finalChit;
+      }
+    }
+  </script>
+
+</body>
+</html>
